@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="القرآن الكريم">
+<meta name="theme-color" content="#0e4e40">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
+<title>القرآن الكريم</title>
+<style>
+@font-face{font-family:Q;src:url(AmiriQuran.ttf)}
+@font-face{font-family:A;src:url(Amiri-Regular.woff2)}
+@font-face{font-family:HD;src:url(fonts/QCF4_QBSML.woff2)}
+@font-face{font-family:P1;src:url(fonts/QCF4_Hafs_01_W.woff2)}@font-face{font-family:P2;src:url(fonts/QCF4_Hafs_02_W.woff2)}@font-face{font-family:P3;src:url(fonts/QCF4_Hafs_03_W.woff2)}@font-face{font-family:P4;src:url(fonts/QCF4_Hafs_04_W.woff2)}@font-face{font-family:P5;src:url(fonts/QCF4_Hafs_05_W.woff2)}@font-face{font-family:P6;src:url(fonts/QCF4_Hafs_06_W.woff2)}@font-face{font-family:P7;src:url(fonts/QCF4_Hafs_07_W.woff2)}@font-face{font-family:P8;src:url(fonts/QCF4_Hafs_08_W.woff2)}@font-face{font-family:P9;src:url(fonts/QCF4_Hafs_09_W.woff2)}@font-face{font-family:P10;src:url(fonts/QCF4_Hafs_10_W.woff2)}@font-face{font-family:P11;src:url(fonts/QCF4_Hafs_11_W.woff2)}@font-face{font-family:P12;src:url(fonts/QCF4_Hafs_12_W.woff2)}@font-face{font-family:P13;src:url(fonts/QCF4_Hafs_13_W.woff2)}@font-face{font-family:P14;src:url(fonts/QCF4_Hafs_14_W.woff2)}@font-face{font-family:P15;src:url(fonts/QCF4_Hafs_15_W.woff2)}@font-face{font-family:P16;src:url(fonts/QCF4_Hafs_16_W.woff2)}@font-face{font-family:P17;src:url(fonts/QCF4_Hafs_17_W.woff2)}@font-face{font-family:P18;src:url(fonts/QCF4_Hafs_18_W.woff2)}@font-face{font-family:P19;src:url(fonts/QCF4_Hafs_19_W.woff2)}@font-face{font-family:P20;src:url(fonts/QCF4_Hafs_20_W.woff2)}@font-face{font-family:P21;src:url(fonts/QCF4_Hafs_21_W.woff2)}@font-face{font-family:P22;src:url(fonts/QCF4_Hafs_22_W.woff2)}@font-face{font-family:P23;src:url(fonts/QCF4_Hafs_23_W.woff2)}@font-face{font-family:P24;src:url(fonts/QCF4_Hafs_24_W.woff2)}@font-face{font-family:P25;src:url(fonts/QCF4_Hafs_25_W.woff2)}@font-face{font-family:P26;src:url(fonts/QCF4_Hafs_26_W.woff2)}@font-face{font-family:P27;src:url(fonts/QCF4_Hafs_27_W.woff2)}@font-face{font-family:P28;src:url(fonts/QCF4_Hafs_28_W.woff2)}@font-face{font-family:P29;src:url(fonts/QCF4_Hafs_29_W.woff2)}@font-face{font-family:P30;src:url(fonts/QCF4_Hafs_30_W.woff2)}@font-face{font-family:P31;src:url(fonts/QCF4_Hafs_31_W.woff2)}@font-face{font-family:P32;src:url(fonts/QCF4_Hafs_32_W.woff2)}@font-face{font-family:P33;src:url(fonts/QCF4_Hafs_33_W.woff2)}@font-face{font-family:P34;src:url(fonts/QCF4_Hafs_34_W.woff2)}@font-face{font-family:P35;src:url(fonts/QCF4_Hafs_35_W.woff2)}@font-face{font-family:P36;src:url(fonts/QCF4_Hafs_36_W.woff2)}@font-face{font-family:P37;src:url(fonts/QCF4_Hafs_37_W.woff2)}@font-face{font-family:P38;src:url(fonts/QCF4_Hafs_38_W.woff2)}@font-face{font-family:P39;src:url(fonts/QCF4_Hafs_39_W.woff2)}@font-face{font-family:P40;src:url(fonts/QCF4_Hafs_40_W.woff2)}@font-face{font-family:P41;src:url(fonts/QCF4_Hafs_41_W.woff2)}@font-face{font-family:P42;src:url(fonts/QCF4_Hafs_42_W.woff2)}@font-face{font-family:P43;src:url(fonts/QCF4_Hafs_43_W.woff2)}@font-face{font-family:P44;src:url(fonts/QCF4_Hafs_44_W.woff2)}@font-face{font-family:P45;src:url(fonts/QCF4_Hafs_45_W.woff2)}@font-face{font-family:P46;src:url(fonts/QCF4_Hafs_46_W.woff2)}@font-face{font-family:P47;src:url(fonts/QCF4_Hafs_47_W.woff2)}
+:root{--g:#0e4e40;--gold:#b8892f;--bg:#f8f3e6;--card:#fffdf7;--tx:#1d241f;--mut:#6d7169;--hl:#f1e3b8;--paper:#fdf8e9;--fs:20px}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1613;--card:#18221e;--tx:#ece6d6;--mut:#9ca49b;--hl:#4a431f;--gold:#dbb45c;--paper:#131a16}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:A,serif;user-select:none}
+header{position:sticky;top:0;z-index:3;background:var(--g);color:#fff;padding:6px 10px;display:flex;align-items:center;gap:6px}
+header h1{flex:1;margin:0;font-size:20px;text-align:center}
+button,input,select{font:inherit;color:inherit}
+button{border:0;border-radius:10px;background:transparent;padding:4px 10px;min-width:44px;min-height:44px}
+[hidden]{display:none!important}
+.wrap{padding:12px;max-width:760px;margin:auto}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.cards button{background:var(--g);color:#fff;font-size:18px;padding:12px}
+#resume,#findBtn{grid-column:1/-1}.cards #resume{background:var(--hl);color:var(--tx)}
+.line{display:flex;gap:8px;margin-bottom:10px}
+input[type=search],input[type=number]{flex:1;min-width:0;padding:8px 14px;border-radius:12px;border:1px solid var(--gold);background:var(--card);font-size:17px}
+.solid{background:var(--g);color:#fff}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{flex:1;border:1px solid var(--gold)}.tabs button.sel{background:var(--g);color:#fff}
+.row{display:flex;align-items:center;gap:12px;width:100%;background:var(--card);margin-bottom:8px;padding:8px 12px;text-align:right}
+.num{width:40px;height:40px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;flex:none}
+.row b{flex:1;font-size:20px}.row small{color:var(--mut);font-size:13px}
+.credit{text-align:center;color:var(--mut);padding:18px 8px;font-size:15px}
+/* المصحف */
+#reader{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;background:var(--bg)}
+#pager{flex:1;position:relative;overflow:hidden;touch-action:none;direction:ltr}
+.page{position:absolute;inset:0;display:flex;flex-direction:column;padding:6px;background:var(--bg);will-change:transform;direction:rtl}
+.frame{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--paper);border:2px solid var(--gold);outline:1px solid var(--g);outline-offset:2px;border-radius:6px;padding:2px 5px;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--gold)}
+.ph,.pf{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--gold);padding:2px 8px;line-height:1.7;flex:none}
+.ph{border-bottom:1px solid var(--gold)}.pf{border-top:1px solid var(--gold)}
+.pn{border:1px solid var(--gold);border-radius:20px;padding:0 16px;color:var(--tx);font-size:16px}
+.pf span{flex:1}.pf span:last-child{text-align:left}.pf .pn{flex:none}
+.lines{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.ln{display:flex;justify-content:center;align-items:center;white-space:nowrap;direction:rtl;line-height:1}
+.ln.full{justify-content:space-between}
+.w{unicode-bidi:bidi-override;direction:rtl}.w.on{background:var(--hl)}
+.hd{border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:-4px;border-radius:8px;background:color-mix(in srgb,var(--gold) 12%,transparent);justify-content:center;margin:1px 0;overflow:hidden}
+.hd span{font-family:HD;line-height:1}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:3px solid var(--gold);padding:5px 8px 8px;box-shadow:0 0 16px #0005}
+#bar.top{bottom:auto;top:0;border-top:0;border-bottom:3px solid var(--gold)}
+#info{text-align:center;font-size:14px;color:var(--mut);line-height:1.7}
+#brief{max-height:17vh;overflow:auto;background:var(--hl);border-radius:10px;padding:4px 10px;margin:3px 0 6px;font-size:16px;line-height:1.75}
+#brief small{display:block;color:var(--mut);font-size:12px}
+.btns{display:flex;gap:4px}
+.btns button{background:var(--g);color:#fff;font-size:14px;padding:2px 6px;flex:1 1 auto;min-height:40px}.btns #close{flex:0 0 44px}
+.opts{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-top:6px;gap:8px}
+select{background:var(--card);border:1px solid var(--gold);border-radius:8px;padding:5px}
+.save{display:block;font-size:14px;margin-top:6px}.save small{color:var(--mut)}
+.sheet{position:fixed;inset:0;z-index:7;background:var(--bg);display:flex;flex-direction:column}
+.sheet .body{overflow:auto;padding:14px;line-height:2;font-size:var(--fs);flex:1}
+.quote{font-family:Q;background:var(--hl);border-radius:12px;padding:8px 12px;line-height:2.4}
+.body p{white-space:pre-wrap}.mut{color:var(--mut);text-align:center}
+.zk{background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:10px 14px;margin-bottom:12px}
+.zk .t{line-height:2.2}.zk.done{opacity:.5}
+.zk{cursor:pointer}.zk:not(.done):active{background:var(--hl)}.zk .c{display:block;width:100%;background:var(--g);color:#fff;font-size:18px;margin-top:6px}
+.zk details{font-size:.75em;color:var(--mut)}
+#find .top{padding:10px 12px 0}#find input[type=search]{width:100%;font-size:19px}
+#find label{display:inline-flex;gap:6px;align-items:center;margin-top:6px;font-size:15px}
+.res{display:block;width:100%;text-align:right;background:var(--card);margin-bottom:10px;padding:8px 12px;content-visibility:auto;contain-intrinsic-size:auto 120px}
+.res small{display:block;color:var(--gold);font-size:14px}.res div{line-height:2}
+mark{background:var(--hl);color:inherit;border-radius:4px}
+/* المساحات الآمنة في الأيفون */
+header{padding-top:calc(6px + env(safe-area-inset-top))}
+#bar{padding-bottom:calc(8px + env(safe-area-inset-bottom))}#bar.top{padding-top:calc(5px + env(safe-area-inset-top));padding-bottom:8px}
+#reader{padding-bottom:env(safe-area-inset-bottom);background:var(--bg)}
+.sheet .body,#home .wrap{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{-webkit-user-select:none;-webkit-touch-callout:none}button{touch-action:manipulation}
+#install{background:var(--hl);border-radius:12px;padding:10px 12px;margin-bottom:10px;line-height:1.8}
+</style></head><body>
+<main id="home">
+ <header><h1>القرآن الكريم</h1><button id="aboutBtn">حول</button></header>
+ <div class="wrap">
+  <div id="install" hidden><b>للتثبيت على الأيفون:</b> افتح هذه الصفحة في Safari، ثم زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية»، وافتح التطبيق من أيقونته.</div>
+  <div id="offline" class="mut"></div>
+  <div class="cards"><button id="resume"></button><button id="findBtn">🔍 البحث في الآيات</button><button data-azkar="1">أذكار الصباح</button><button data-azkar="2">أذكار المساء</button></div>
+  <div class="line"><input id="goPage" type="number" inputmode="numeric" min="1" max="604" placeholder="رقم الصفحة (١ - ٦٠٤)"><button id="goBtn" class="solid">انتقال</button></div>
+  <div class="tabs"><button id="tabS" class="sel">السور</button><button id="tabJ">الأجزاء</button></div>
+  <div id="sPane"><div class="line"><input id="q" type="search" placeholder="ابحث باسم السورة أو رقمها"></div><div id="list"></div></div>
+  <div id="juzList" hidden></div>
+  <div class="credit">© برمجة وتطوير: محمد عوض الله<br>جميع الحقوق محفوظة</div>
+ </div>
+</main>
+<section id="reader" hidden>
+ <header><button id="back" aria-label="رجوع">➜</button><h1 id="title"></h1></header>
+ <div id="pager"></div>
+</section>
+<div id="bar" hidden>
+ <div id="info"></div>
+ <div id="brief"></div>
+ <div class="btns">
+  <button id="prev">السابقة</button><button id="pp">إيقاف مؤقت</button><button id="next">التالية</button>
+  <button id="taf">خواطر الشعراوي</button><button id="close" aria-label="إغلاق">✕</button>
+ </div>
+ <label class="save"><input type="checkbox" class="saver"> توفير الباقة <small id="saveNote"></small></label>
+ <div class="opts">
+  <label><input type="checkbox" id="cont"> تلاوة متتابعة</label>
+  <select id="reciter" aria-label="القارئ">
+   <option value="Abdul_Basit_Murattal_64kbps">عبد الباسط - مرتل</option>
+   <option value="Abdul_Basit_Mujawwad_128kbps">عبد الباسط - مجود</option>
+   <option value="Minshawy_Murattal_128kbps">المنشاوي - مرتل</option>
+   <option value="Minshawy_Mujawwad_64kbps">المنشاوي - مجود</option>
+  </select>
+ </div>
+</div>
+<div id="azkar" class="sheet" hidden><header><button data-close aria-label="إغلاق">➜</button><h1 id="zTitle"></h1><button id="minus" aria-label="تصغير الخط">أ−</button><button id="plus" aria-label="تكبير الخط">أ+</button></header><div class="body" id="zBody"></div></div>
+<div id="find" class="sheet" hidden><header><button data-close aria-label="إغلاق">➜</button><h1>البحث في الآيات</h1></header>
+ <div class="top"><input id="fq" type="search" placeholder="اكتب كلمة أو جزءاً من آية، مثل: العذاب" autocomplete="off">
+ <label><input type="checkbox" id="whole"> كلمة كاملة فقط</label><div id="fcount" class="mut"></div></div>
+ <div class="body" id="fBody"></div></div>
+<div id="tafsir" class="sheet" hidden><header><button data-close aria-label="إغلاق">➜</button><h1 id="tTitle"></h1></header><div class="body" id="tBody"></div></div>
+<div id="about" class="sheet" hidden><header><button data-close aria-label="إغلاق">➜</button><h1>حول التطبيق</h1></header><div class="body">
+ <p><b>© برمجة وتطوير: محمد عوض الله</b>
+جميع حقوق برمجة التطبيق وتصميمه محفوظة.</p>
+ <div class="zk" style="cursor:auto"><label class="save"><input type="checkbox" class="saver"> وضع توفير الباقة</label>
+ <div class="mut">المنشاوي المرتل بجودة 16kbps (بيانات أقل بنحو ٨٥٪ وصوت أقل نقاءً). عبد الباسط المرتل 64kbps. التلاوتان المجودتان لا تتأثران بهذا الخيار.</div></div>
+ <div class="zk"><div id="cache"></div><button id="clear" class="c">حذف التلاوات المحفوظة</button></div>
+ <p>صفحات المصحف: خط مصحف المدينة النبوية (الإصدار الرابع ١٤٤١هـ) — خط عثمان طه، مجمع الملك فهد؛ نسخة الخط: أحمد الغريب؛ البيانات: مشروع quran-qcf4
+بيانات الأجزاء والأحزاب: مشروع quran-meta
+التلاوة: الشيخ عبد الباسط عبد الصمد والشيخ محمد صديق المنشاوي رحمهما الله — من موقع EveryAyah.com
+التفسير المختصر: «المختصر في التفسير» — مركز تفسير للدراسات القرآنية (عبر مشروع tafsir_api)
+خواطر الشيخ محمد متولي الشعراوي رحمه الله — عبر Quranpedia.net
+الأذكار: مشروع Seen-Arabic / Morning-And-Evening-Adhkar-DB
+نص البحث (الرسم الإملائي): مشروع fawazahmed0/quran-api
+نص الآيات: QuranEnc.com عبر مشروع quran-json (رخصة CC BY-SA 4.0)
+خط الواجهة: Amiri (رخصة SIL OFL)</p>
+ <p>حقوق التلاوات والتفسير والنصوص والخطوط لأصحابها.</p>
+</div></div>
+<script src="quran.js"></script><script src="brief.js"></script><script src="pages.js"></script><script src="meta.js"></script><script src="azkar.js"></script><script src="search.js"></script><script src="files.js"></script><script src="app.js"></script><script src="web-bridge.js"></script>
+</body></html>
